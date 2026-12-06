@@ -1,0 +1,4 @@
+repo_owner: YOUR_GITHUB_LOGIN
+taski_domain: https://YOUR_TASKI_DOMAIN
+kittygram_domain: https://YOUR_DOMAIN/kittygram
+dockerhub_username: YOUR_DOCKERHUB_LOGIN
